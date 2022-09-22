@@ -1,4 +1,7 @@
 here's the tutorial
+Youtube video tutorial for setting up the modding tools. 
+
+[![youtubethumbnail](http://img.youtube.com/vi/IIVo6dXu8lw/0.jpg)](http://www.youtube.com/watch?v=IIVo6dXu8lw "Setting Up Unity 2020.3 for Ravenfield Modding")
 
 ![tutorial1](https://user-images.githubusercontent.com/8041921/175205925-fef3ef2e-f6fa-4a29-b4c1-fded1e2d7317.jpg)
 ![tutorial2](https://user-images.githubusercontent.com/8041921/175205926-44a84a32-42f1-4c03-8ff2-f28513f625e1.jpg)
